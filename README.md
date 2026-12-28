@@ -46,7 +46,7 @@ Comparisons between countries showed that higher total GDP does not necessarily 
 
 ### Final Visualisation
 
-![Life expectancy versus log GDP
+![Life expectancy versus log GDP](life_exp_vs_gdp.png)
 
 The logarithmic transformation makes it easier to compare countries with very different GDP values while retaining the overall relationship between the variables.
 
